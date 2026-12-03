@@ -13,7 +13,7 @@ export default function Footer() {
     <footer className="border-t border-gold-900/50 bg-ink-900 py-12">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-8 px-5 sm:px-8 md:flex-row md:justify-between">
         <a href="#inicio" className="flex items-center gap-3" aria-label="Voltar ao início">
-          <img src="/logo_jm.png" alt="Logotipo da Barbearia JM" className="h-14 w-auto" />
+          <img src="/images/logo_jm.png" alt="Logotipo da Barbearia JM" className="h-14 w-auto" />
         </a>
 
         <nav className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3" aria-label="Rodapé">
