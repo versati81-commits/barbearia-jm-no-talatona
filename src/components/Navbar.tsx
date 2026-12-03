@@ -45,7 +45,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
         <a href="#inicio" onClick={closeMenu} className="flex items-center" aria-label="Início">
-          <img src="/logo_jm.png" alt="Logotipo da Barbearia JM" className="h-12 w-auto transition-all duration-500 sm:h-14" />
+          <<img src="/images/logo_jm.png" alt="Logotipo da Barbearia JM" className="h-12 w-auto transition-all duration-500 sm:h-14" />
         </a>
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Principal">
