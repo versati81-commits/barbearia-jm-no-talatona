@@ -27,20 +27,20 @@ export default function Work() {
   const closeLightbox = useCallback(() => setActiveIndex(null), []);
 
   return (
-    <section id="trabalho" className="relative overflow-hidden bg-ink-900 py-20 sm:py-32">
+    <section id="trabalho" className="relative overflow-hidden bg-ink-900 py-16 sm:py-24 lg:py-32">
       <div className="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-gold-500/60 to-transparent" aria-hidden="true" />
 
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400">O Nosso Trabalho</p>
-          <h2 className="mt-4 font-display text-4xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
+          <h2 className="mt-4 font-display text-3xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
             Estilo, precisão e qualidade em cada corte
           </h2>
         </Reveal>
 
-        <div className="mt-16 space-y-6">
+        <div className="mt-12 grid grid-cols-2 gap-6 sm:mt-16">
           {WORK_ITEMS.map((item, index) => (
-            <Reveal key={item.src} delay={index * 150}>
+            <Reveal key={item.src} delay={index * 150} className={index === 0 ? 'col-span-2' : ''}>
               <button
                 type="button"
                 onClick={() => setActiveIndex(index)}
@@ -51,7 +51,7 @@ export default function Work() {
                   src={item.src}
                   alt={item.alt}
                   loading="lazy"
-                  className="block h-auto w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.02]"
+                  className={index === 0 ? 'block h-auto w-full transition-transform duration-[1200ms] ease-out group-hover:scale-[1.02]' : 'block aspect-[4/3] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.02]'}
                 />
                 <span className="absolute bottom-6 right-6 flex items-center gap-2 rounded-full border border-gold-300/70 bg-ink-900/80 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-gold-200 opacity-0 backdrop-blur transition-all duration-500 group-hover:opacity-100 sm:bottom-8 sm:right-8">
                   <Maximize2 className="h-4 w-4" />

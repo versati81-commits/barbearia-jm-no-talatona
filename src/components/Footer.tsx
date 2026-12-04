@@ -10,10 +10,10 @@ const FOOTER_LINKS = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-gold-900/50 bg-ink-900 py-12">
-      <div className="mx-auto flex max-w-7xl flex-col items-center gap-8 px-5 sm:px-8 md:flex-row md:justify-between">
+    <footer className="border-t border-gold-900/50 bg-ink-900 py-10 sm:py-12">
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-5 sm:gap-8 sm:px-8 md:flex-row md:justify-between">
         <a href="#inicio" className="flex items-center gap-3" aria-label="Voltar ao início">
-          <img src="/images/logo_jm.png" alt="Logotipo da Barbearia JM" className="h-14 w-auto" />
+          <img src="/logo_jm.png" alt="Logotipo da Barbearia JM" className="h-14 w-auto" />
         </a>
 
         <nav className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3" aria-label="Rodapé">
@@ -24,7 +24,7 @@ export default function Footer() {
           ))}
         </nav>
 
-        <p className="flex items-center gap-2 text-xs tracking-wide text-ink-400">
+        <p className="flex max-w-full flex-wrap items-center justify-center gap-2 text-center text-xs tracking-wide text-ink-400">
           <Scissors className="h-3.5 w-3.5 text-gold-500" />
           © {new Date().getFullYear()} Barbearia JM do Dangereux. Todos os direitos reservados.
         </p>

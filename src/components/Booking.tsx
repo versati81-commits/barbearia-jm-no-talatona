@@ -29,13 +29,13 @@ const BOOKING_OPTIONS: BookingOption[] = [
 
 export default function Booking() {
   return (
-    <section id="agendamento" className="relative overflow-hidden bg-gradient-to-b from-ink-900 via-ink-800 to-ink-900 py-20 sm:py-32">
+    <section id="agendamento" className="relative overflow-hidden bg-gradient-to-b from-ink-900 via-ink-800 to-ink-900 py-16 sm:py-24 lg:py-32">
       <div className="pointer-events-none absolute left-1/2 top-0 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-gold-500/60 to-transparent" aria-hidden="true" />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400">Agendamento</p>
-          <h2 className="mt-4 font-display text-4xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
+          <h2 className="mt-4 font-display text-3xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
             Marque o seu corte em poucos segundos
           </h2>
           <p className="mt-6 text-base leading-normal text-ink-300">
@@ -43,7 +43,7 @@ export default function Booking() {
           </p>
         </Reveal>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 sm:mt-16 md:grid-cols-2">
           {BOOKING_OPTIONS.map((option, index) => (
             <Reveal key={option.title} delay={index * 150} className="h-full">
               <article className={`group relative flex h-full flex-col overflow-hidden rounded-sm border bg-gradient-to-br from-forest-900 to-ink-900 p-8 transition-all duration-500 hover:-translate-y-1.5 hover:border-gold-400/80 hover:shadow-2xl hover:shadow-black/60 sm:p-10 ${option.featured ? 'border-gold-400/70 shadow-xl shadow-gold-900/30' : 'border-gold-700/50'}`}>

@@ -9,11 +9,11 @@ export default function Gallery() {
   const closeLightbox = useCallback(() => setActiveIndex(null), []);
 
   return (
-    <section id="galeria" className="relative bg-ink-900 py-20 sm:py-32">
+    <section id="galeria" className="relative bg-ink-900 py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400">Galeria</p>
-          <h2 className="mt-4 font-display text-4xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
+          <h2 className="mt-4 font-display text-3xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
             Cortes reais, feitos na nossa barbearia
           </h2>
           <p className="mt-6 text-base leading-normal text-ink-300">
@@ -21,7 +21,7 @@ export default function Gallery() {
           </p>
         </Reveal>
 
-        <ul className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-12 grid gap-6 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {GALLERY_ITEMS.map((item, index) => (
             <li key={item.src}>
               <Reveal delay={index * 150}>

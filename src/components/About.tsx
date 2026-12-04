@@ -33,8 +33,8 @@ const PILLARS: Pillar[] = [
 
 export default function About() {
   return (
-    <section id="sobre" className="relative bg-ink-900 py-20 sm:py-32">
-      <div className="mx-auto grid max-w-7xl items-center gap-16 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
+    <section id="sobre" className="relative bg-ink-900 py-16 sm:py-24 lg:py-32">
+      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:gap-16 sm:px-8 lg:grid-cols-2 lg:gap-20">
         <Reveal>
           <div className="relative">
             <div className="absolute -bottom-4 -right-4 hidden h-full w-full border border-gold-500/40 sm:block" aria-hidden="true" />
@@ -50,7 +50,7 @@ export default function About() {
         <div>
           <Reveal>
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400">Sobre Nós</p>
-            <h2 className="mt-4 font-display text-4xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
+            <h2 className="mt-4 font-display text-3xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
               Uma barbearia feita para quem valoriza o detalhe
             </h2>
             <p className="mt-6 text-base leading-normal text-ink-300 sm:text-lg">
@@ -60,7 +60,7 @@ export default function About() {
             </p>
           </Reveal>
 
-          <div className="mt-10 grid gap-6 sm:grid-cols-2">
+          <div className="mt-8 grid gap-6 sm:mt-10 sm:grid-cols-2">
             {PILLARS.map((pillar, index) => (
               <Reveal key={pillar.title} delay={index * 120}>
                 <div className="group h-full rounded-sm border border-ink-700 bg-ink-800/50 p-6 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/60 hover:bg-ink-800">

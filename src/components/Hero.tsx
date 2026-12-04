@@ -13,13 +13,13 @@ export default function Hero() {
       <div className="absolute inset-0 hidden bg-gradient-to-r from-ink-900/85 via-ink-900/40 to-transparent sm:block" />
       <div className="absolute inset-0 hidden bg-gradient-to-t from-ink-900/80 via-transparent to-ink-900/30 sm:block" />
 
-      <div className="relative mx-auto w-full max-w-7xl px-5 pb-24 pt-[calc(80vw+3rem)] sm:px-8 sm:pt-36 lg:pb-32">
+      <div className="relative mx-auto w-full max-w-7xl px-5 pb-16 pt-[calc(80vw+3rem)] sm:px-8 sm:pb-24 sm:pt-36 lg:pb-32">
         <p className="animate-fade-up text-xs font-semibold uppercase tracking-[0.35em] text-gold-300">
           Barbearia masculina de referência
         </p>
 
         <h1
-          className="mt-6 max-w-3xl animate-fade-up font-display text-5xl font-bold leading-[1.1] text-ink-50 sm:text-6xl lg:text-7xl"
+          className="mt-6 max-w-3xl animate-fade-up font-display text-4xl font-bold leading-[1.1] text-ink-50 sm:text-6xl lg:text-7xl"
           style={{ animationDelay: '150ms' }}
         >
           Barbearia <span className="gold-text">JM</span>

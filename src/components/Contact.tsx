@@ -4,16 +4,16 @@ import { WHATSAPP_CHAT_URL, WHATSAPP_DISPLAY } from '@/lib/contact';
 
 export default function Contact() {
   return (
-    <section id="contactos" className="relative bg-ink-900 py-20 sm:py-32">
+    <section id="contactos" className="relative bg-ink-900 py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400">Contactos</p>
-          <h2 className="mt-4 font-display text-4xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
+          <h2 className="mt-4 font-display text-3xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
             Estamos a um toque de distância
           </h2>
         </Reveal>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2">
+        <div className="mt-12 grid gap-6 sm:mt-16 md:grid-cols-2">
           <Reveal>
             <div className="group flex h-full flex-col rounded-sm border border-ink-700 bg-ink-800/50 p-8 transition-all duration-500 hover:-translate-y-1 hover:border-gold-600/60 sm:p-10">
               <MessageCircle className="h-8 w-8 text-[#25D366]" />

@@ -4,11 +4,11 @@ import { SERVICES } from '@/data/services';
 
 export default function Services() {
   return (
-    <section id="servicos" className="relative overflow-hidden bg-gradient-to-b from-ink-900 via-forest-900/50 to-ink-900 py-20 sm:py-32">
+    <section id="servicos" className="relative overflow-hidden bg-gradient-to-b from-ink-900 via-forest-900/50 to-ink-900 py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-gold-400">Nossos Serviços</p>
-          <h2 className="mt-4 font-display text-4xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
+          <h2 className="mt-4 font-display text-3xl font-bold leading-[1.2] text-ink-50 sm:text-5xl">
             Estilos que definem o seu visual
           </h2>
           <p className="mt-6 text-base leading-normal text-ink-300">
@@ -16,7 +16,7 @@ export default function Services() {
           </p>
         </Reveal>
 
-        <ul className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-12 grid gap-5 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((service, index) => (
             <li key={service.name} className="h-full">
               <Reveal delay={(index % 3) * 100} className="h-full">
